@@ -13562,5 +13562,32 @@
     "price": 79.55000305175781,
     "score": 20,
     "action": "SELL"
+  },
+  {
+    "ticker": "SHOP",
+    "date": "2026-12-01",
+    "time": "12:58:39 AM",
+    "session": "Pre-market",
+    "price": 136.86000061035156,
+    "score": 50,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "AFRM",
+    "date": "2026-12-01",
+    "time": "12:58:39 AM",
+    "session": "Pre-market",
+    "price": 63.02000045776367,
+    "score": 50,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "HOOD",
+    "date": "2026-12-01",
+    "time": "12:58:39 AM",
+    "session": "Pre-market",
+    "price": 69.30999755859375,
+    "score": 50,
+    "action": "WATCH"
   }
 ]

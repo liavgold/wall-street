@@ -14152,3 +14152,97 @@
 [2026-11-30 23:51:13] [ERROR] AMZN analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
 [2026-11-30 23:51:13] [ERROR] 7/10 AMZN — FAILED (after retry)
 [2026-11-30 23:51:17] [ERROR] META analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:58:40] [ERROR] NVDA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:58:40] [ERROR] 1/50 NVDA — FAILED
+[2026-12-01 05:58:44] [ERROR] TSLA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:58:44] [ERROR] 2/50 TSLA — FAILED
+[2026-12-01 05:58:47] [ERROR] AMD analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:58:47] [ERROR] 3/50 AMD — FAILED
+[2026-12-01 05:58:50] [ERROR] PLTR analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:58:50] [ERROR] 4/50 PLTR — FAILED
+[2026-12-01 05:58:53] [ERROR] MSTR analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:58:53] [ERROR] 5/50 MSTR — FAILED
+[2026-12-01 05:58:57] [ERROR] SMCI analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:58:57] [ERROR] 6/50 SMCI — FAILED
+[2026-12-01 05:59:00] [ERROR] PANW analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:59:00] [ERROR] 7/50 PANW — FAILED
+[2026-12-01 05:59:03] [ERROR] ELF analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:59:03] [ERROR] 8/50 ELF — FAILED
+[2026-12-01 05:59:07] [ERROR] CRWD analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:59:07] [ERROR] 9/50 CRWD — FAILED
+[2026-12-01 05:59:10] [ERROR] SNOW analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:59:10] [ERROR] 10/50 SNOW — FAILED
+[2026-12-01 05:59:13] [ERROR] NET analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:59:13] [ERROR] 11/50 NET — FAILED
+[2026-12-01 05:59:17] [ERROR] DDOG analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:59:17] [ERROR] 12/50 DDOG — FAILED
+[2026-12-01 05:59:20] [ERROR] COIN analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:59:20] [ERROR] 13/50 COIN — FAILED
+[2026-12-01 05:59:23] [ERROR] MELI analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:59:23] [ERROR] 14/50 MELI — FAILED
+[2026-12-01 05:59:27] [ERROR] TTD analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:59:27] [ERROR] 15/50 TTD — FAILED
+[2026-12-01 05:59:33] [ERROR] SQ analysis failed: No data found, symbol may be delisted
+[2026-12-01 05:59:33] [ERROR] 17/50 SQ — FAILED
+[2026-12-01 05:59:43] [ERROR] RBLX analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:59:43] [ERROR] 20/50 RBLX — FAILED
+[2026-12-01 05:59:46] [ERROR] UBER analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:59:46] [ERROR] 21/50 UBER — FAILED
+[2026-12-01 05:59:50] [ERROR] ABNB analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:59:50] [ERROR] 22/50 ABNB — FAILED
+[2026-12-01 05:59:53] [ERROR] DASH analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:59:53] [ERROR] 23/50 DASH — FAILED
+[2026-12-01 05:59:56] [ERROR] DUOL analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:59:56] [ERROR] 24/50 DUOL — FAILED
+[2026-12-01 05:59:59] [ERROR] MNDY analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 05:59:59] [ERROR] 25/50 MNDY — FAILED
+[2026-12-01 06:00:04] [ERROR] ZS analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:00:04] [ERROR] 26/50 ZS — FAILED
+[2026-12-01 06:00:09] [ERROR] OKTA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:00:09] [ERROR] 27/50 OKTA — FAILED
+[2026-12-01 06:00:14] [ERROR] BILL analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:00:14] [ERROR] 28/50 BILL — FAILED
+[2026-12-01 06:00:17] [ERROR] HUBS analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:00:17] [ERROR] 29/50 HUBS — FAILED
+[2026-12-01 06:00:21] [ERROR] GDDY analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:00:21] [ERROR] 30/50 GDDY — FAILED
+[2026-12-01 06:00:25] [ERROR] TEAM analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:00:25] [ERROR] 31/50 TEAM — FAILED
+[2026-12-01 06:00:28] [ERROR] MDB analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:00:28] [ERROR] 32/50 MDB — FAILED
+[2026-12-01 06:00:32] [ERROR] ESTC analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:00:32] [ERROR] 33/50 ESTC — FAILED
+[2026-12-01 06:00:36] [ERROR] IOT analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:00:36] [ERROR] 34/50 IOT — FAILED
+[2026-12-01 06:00:39] [ERROR] CFLT analysis failed: No data found, symbol may be delisted
+[2026-12-01 06:00:39] [ERROR] 35/50 CFLT — FAILED
+[2026-12-01 06:00:44] [ERROR] TOST analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:00:44] [ERROR] 36/50 TOST — FAILED
+[2026-12-01 06:00:47] [ERROR] APP analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:00:47] [ERROR] 37/50 APP — FAILED
+[2026-12-01 06:00:51] [ERROR] CELH analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:00:51] [ERROR] 38/50 CELH — FAILED
+[2026-12-01 06:00:54] [ERROR] ONON analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:00:54] [ERROR] 39/50 ONON — FAILED
+[2026-12-01 06:00:57] [ERROR] DECK analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:00:57] [ERROR] 40/50 DECK — FAILED
+[2026-12-01 06:01:02] [ERROR] AXON analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:01:02] [ERROR] 41/50 AXON — FAILED
+[2026-12-01 06:01:06] [ERROR] TW analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:01:06] [ERROR] 42/50 TW — FAILED
+[2026-12-01 06:01:10] [ERROR] FICO analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:01:10] [ERROR] 43/50 FICO — FAILED
+[2026-12-01 06:01:14] [ERROR] LULU analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:01:14] [ERROR] 44/50 LULU — FAILED
+[2026-12-01 06:01:18] [ERROR] WDAY analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:01:18] [ERROR] 45/50 WDAY — FAILED
+[2026-12-01 06:01:21] [ERROR] ADSK analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:01:21] [ERROR] 46/50 ADSK — FAILED
+[2026-12-01 06:01:24] [ERROR] FTNT analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:01:24] [ERROR] 47/50 FTNT — FAILED
+[2026-12-01 06:01:28] [ERROR] ARM analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:01:28] [ERROR] 48/50 ARM — FAILED
+[2026-12-01 06:01:31] [ERROR] AAPL analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:01:31] [ERROR] 49/50 AAPL — FAILED
+[2026-12-01 06:01:35] [ERROR] MSFT analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-01 06:01:35] [ERROR] 50/50 MSFT — FAILED
