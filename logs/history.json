@@ -13618,29 +13618,29 @@
     "action": "SELL"
   },
   {
-    "ticker": "META",
+    "ticker": "MSTR",
     "date": "2026-12-02",
     "time": "03:22:32 AM",
     "session": "Pre-market",
-    "price": 647.969970703125,
+    "price": 85.38999938964844,
+    "score": 40,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "META",
+    "date": "2026-12-02",
+    "time": "11:18:01 AM",
+    "session": "Intraday",
+    "price": 641.4600219726562,
     "score": 60,
     "action": "WATCH"
   },
   {
     "ticker": "GOOGL",
     "date": "2026-12-02",
-    "time": "03:22:32 AM",
-    "session": "Pre-market",
-    "price": 299.9800109863281,
-    "score": 50,
-    "action": "WATCH"
-  },
-  {
-    "ticker": "MSTR",
-    "date": "2026-12-02",
-    "time": "03:22:32 AM",
-    "session": "Pre-market",
-    "price": 85.38999938964844,
+    "time": "11:18:01 AM",
+    "session": "Intraday",
+    "price": 293.3900146484375,
     "score": 40,
     "action": "WATCH"
   }
