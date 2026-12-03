@@ -12,8 +12,8 @@
   "sharpe_ratio": -0.2,
   "calmar_ratio": -0.46,
   "slippage_bps": 0.1,
-  "vix_at_run": 21.57,
-  "vix_regime": "21.57 — Normal",
+  "vix_at_run": 18.77,
+  "vix_regime": "18.77 — Normal",
   "rows": [
     {
       "ticker": "SMCI",
