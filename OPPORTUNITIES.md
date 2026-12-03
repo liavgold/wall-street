@@ -1,13 +1,13 @@
 # WallStreet Opportunities
 
-> **Scan Date:** 2026-12-02 | **Time:** 11:18:01 AM | **Session:** Intraday | **Mode:** FAST | **Tickers Scanned:** 2
+> **Scan Date:** 2026-12-03 | **Time:** 08:01:06 AM | **Session:** Pre-market | **Mode:** FAST | **Tickers Scanned:** 2
 
 ## Market Context
 
 | Indicator | Value |
 | --------- | ----- |
-| VIX | 18.8 (ELEVATED) |
-| Sector Health | Market Flat (SPY 0.03%) |
+| VIX | 21.67 (ELEVATED) |
+| Sector Health | Market Flat (SPY -0.03%) |
 | General Sentiment | Cautious — normal volatility |
 
 > **Filters:** (Score > 75 OR Explosive Buy) AND Earnings Surprise > 0% AND Relative Strength > 0

@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-02",
-  "start_date": "2024-12-02",
-  "end_date": "2026-12-02",
-  "data_points": 23,
-  "win_rate": 17.39,
-  "profit_factor": 0.39,
-  "alpha_vs_spy": -26.58,
-  "total_return": -4.15,
-  "spy_return": 22.43,
-  "max_drawdown": -4.15,
-  "sharpe_ratio": -0.22,
-  "calmar_ratio": -0.51,
+  "generated_at": "2026-12-03",
+  "start_date": "2024-12-03",
+  "end_date": "2026-12-03",
+  "data_points": 22,
+  "win_rate": 22.73,
+  "profit_factor": 0.44,
+  "alpha_vs_spy": -26.12,
+  "total_return": -3.77,
+  "spy_return": 22.35,
+  "max_drawdown": -4.14,
+  "sharpe_ratio": -0.2,
+  "calmar_ratio": -0.46,
   "slippage_bps": 0.1,
-  "vix_at_run": 18.85,
-  "vix_regime": "18.85 — Normal",
+  "vix_at_run": 21.57,
+  "vix_regime": "21.57 — Normal",
   "rows": [
     {
       "ticker": "SMCI",
@@ -225,28 +225,6 @@
       "exitReason": "STOP_LOSS"
     },
     {
-      "ticker": "AAPL",
-      "date": "2025-10-01",
-      "action": "BUY",
-      "pct_change": -0.1,
-      "win": false,
-      "entryPrice": 255.3,
-      "exitPrice": 255.04,
-      "exitDate": "2025-10-15",
-      "exitReason": "STOP_LOSS"
-    },
-    {
-      "ticker": "AAPL",
-      "date": "2025-10-31",
-      "action": "BUY",
-      "pct_change": -0.1,
-      "win": false,
-      "entryPrice": 277.27,
-      "exitPrice": 276.99,
-      "exitDate": "2025-11-14",
-      "exitReason": "STOP_LOSS"
-    },
-    {
       "ticker": "MSFT",
       "date": "2026-09-29",
       "action": "BUY",
@@ -267,6 +245,17 @@
       "exitPrice": 184.47,
       "exitDate": "2026-10-30",
       "exitReason": "STOP_LOSS"
+    },
+    {
+      "ticker": "PLTR",
+      "date": "2026-12-01",
+      "action": "BUY",
+      "pct_change": 7.46,
+      "win": true,
+      "entryPrice": 170.91,
+      "exitPrice": 183.66,
+      "exitDate": "2026-12-02",
+      "exitReason": "TIME"
     }
   ]
 }

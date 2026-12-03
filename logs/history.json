@@ -13643,5 +13643,23 @@
     "price": 293.3900146484375,
     "score": 40,
     "action": "WATCH"
+  },
+  {
+    "ticker": "META",
+    "date": "2026-12-03",
+    "time": "08:01:06 AM",
+    "session": "Pre-market",
+    "price": 646.2999877929688,
+    "score": 60,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "GOOGL",
+    "date": "2026-12-03",
+    "time": "08:01:06 AM",
+    "session": "Pre-market",
+    "price": 291.6300048828125,
+    "score": 50,
+    "action": "WATCH"
   }
 ]
