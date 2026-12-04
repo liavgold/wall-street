@@ -13688,5 +13688,41 @@
     "price": 286.20001220703125,
     "score": 50,
     "action": "WATCH"
+  },
+  {
+    "ticker": "SHOP",
+    "date": "2026-12-04",
+    "time": "05:40:21 PM",
+    "session": "Post-market",
+    "price": 141.6699981689453,
+    "score": 50,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "AFRM",
+    "date": "2026-12-04",
+    "time": "05:40:21 PM",
+    "session": "Post-market",
+    "price": 62.900001525878906,
+    "score": 40,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "AAPL",
+    "date": "2026-12-04",
+    "time": "05:40:21 PM",
+    "session": "Post-market",
+    "price": 345.8699951171875,
+    "score": 60,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "MSFT",
+    "date": "2026-12-04",
+    "time": "05:40:21 PM",
+    "session": "Post-market",
+    "price": 450,
+    "score": 50,
+    "action": "WATCH"
   }
 ]
