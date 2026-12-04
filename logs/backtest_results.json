@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-03",
-  "start_date": "2024-12-03",
-  "end_date": "2026-12-03",
+  "generated_at": "2026-12-04",
+  "start_date": "2024-12-04",
+  "end_date": "2026-12-04",
   "data_points": 22,
   "win_rate": 22.73,
   "profit_factor": 0.44,
-  "alpha_vs_spy": -26.12,
-  "total_return": -3.77,
-  "spy_return": 22.35,
+  "alpha_vs_spy": -25.47,
+  "total_return": -3.83,
+  "spy_return": 21.64,
   "max_drawdown": -4.14,
   "sharpe_ratio": -0.2,
-  "calmar_ratio": -0.46,
+  "calmar_ratio": -0.47,
   "slippage_bps": 0.1,
-  "vix_at_run": 18.71,
-  "vix_regime": "18.71 — Normal",
+  "vix_at_run": 20,
+  "vix_regime": "20 — Normal",
   "rows": [
     {
       "ticker": "SMCI",
@@ -250,11 +250,11 @@
       "ticker": "PLTR",
       "date": "2026-12-01",
       "action": "BUY",
-      "pct_change": 7.46,
+      "pct_change": 6.25,
       "win": true,
       "entryPrice": 170.91,
-      "exitPrice": 183.66,
-      "exitDate": "2026-12-02",
+      "exitPrice": 181.59,
+      "exitDate": "2026-12-03",
       "exitReason": "TIME"
     }
   ]
