@@ -1,9 +1,9 @@
 {
-  "cachedAt": 1796104902782,
+  "cachedAt": 1796712593042,
   "data": {
     "epsGrowthYoY": 12.1,
-    "hasPosEpsSurprise": false,
-    "epsSurprisePct": null,
+    "hasPosEpsSurprise": true,
+    "epsSurprisePct": 8.45,
     "hasInsiderBuying": false,
     "insiderBuyCount": 0
   }
