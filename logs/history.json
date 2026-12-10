@@ -13823,5 +13823,32 @@
     "price": 64.4000015258789,
     "score": 5,
     "action": "SELL"
+  },
+  {
+    "ticker": "META",
+    "date": "2026-12-10",
+    "time": "03:56:46 AM",
+    "session": "Pre-market",
+    "price": 651.1699829101562,
+    "score": 60,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "GOOGL",
+    "date": "2026-12-10",
+    "time": "03:56:46 AM",
+    "session": "Pre-market",
+    "price": 282.5400085449219,
+    "score": 50,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "MSTR",
+    "date": "2026-12-10",
+    "time": "03:56:46 AM",
+    "session": "Pre-market",
+    "price": 70.0999984741211,
+    "score": 40,
+    "action": "WATCH"
   }
 ]
