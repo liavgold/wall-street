@@ -13854,8 +13854,8 @@
   {
     "ticker": "META",
     "date": "2026-12-11",
-    "time": "11:00:42 PM",
-    "session": "Post-market",
+    "time": "05:28:58 AM",
+    "session": "Pre-market",
     "price": 649.3400268554688,
     "score": 63,
     "action": "WATCH"
@@ -13863,8 +13863,8 @@
   {
     "ticker": "GOOGL",
     "date": "2026-12-11",
-    "time": "11:00:42 PM",
-    "session": "Post-market",
+    "time": "05:28:58 AM",
+    "session": "Pre-market",
     "price": 271.9800109863281,
     "score": 35,
     "action": "WATCH"
@@ -13872,10 +13872,10 @@
   {
     "ticker": "MSTR",
     "date": "2026-12-11",
-    "time": "11:00:42 PM",
-    "session": "Post-market",
+    "time": "05:28:58 AM",
+    "session": "Pre-market",
     "price": 64.33000183105469,
-    "score": 11,
+    "score": 18,
     "action": "SELL"
   }
 ]
