@@ -13879,33 +13879,6 @@
     "action": "SELL"
   },
   {
-    "ticker": "META",
-    "date": "2026-12-12",
-    "time": "10:52:44 PM",
-    "session": "Post-market",
-    "price": 687.3400268554688,
-    "score": 105,
-    "action": "WATCH"
-  },
-  {
-    "ticker": "GOOGL",
-    "date": "2026-12-12",
-    "time": "10:52:44 PM",
-    "session": "Post-market",
-    "price": 268.8500061035156,
-    "score": 45,
-    "action": "WATCH"
-  },
-  {
-    "ticker": "MSTR",
-    "date": "2026-12-12",
-    "time": "10:52:44 PM",
-    "session": "Post-market",
-    "price": 60.15999984741211,
-    "score": 15,
-    "action": "SELL"
-  },
-  {
     "ticker": "SHOP",
     "date": "2026-12-12",
     "time": "02:46:47 AM",
@@ -13949,5 +13922,32 @@
     "price": 448.5299987792969,
     "score": 75,
     "action": "WATCH"
+  },
+  {
+    "ticker": "META",
+    "date": "2026-12-12",
+    "time": "05:40:05 AM",
+    "session": "Pre-market",
+    "price": 687.3400268554688,
+    "score": 105,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "GOOGL",
+    "date": "2026-12-12",
+    "time": "05:40:05 AM",
+    "session": "Pre-market",
+    "price": 268.8500061035156,
+    "score": 45,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "MSTR",
+    "date": "2026-12-12",
+    "time": "05:40:05 AM",
+    "session": "Pre-market",
+    "price": 60.15999984741211,
+    "score": 15,
+    "action": "SELL"
   }
 ]
