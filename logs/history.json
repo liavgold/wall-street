@@ -14021,5 +14021,14 @@
     "price": 431.92999267578125,
     "score": 65,
     "action": "WATCH"
+  },
+  {
+    "ticker": "NVDA",
+    "date": "2026-12-15",
+    "time": "10:00:50 AM",
+    "session": "Intraday",
+    "price": 122.77999877929688,
+    "score": 35,
+    "action": "WATCH"
   }
 ]
