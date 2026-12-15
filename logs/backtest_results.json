@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-12",
-  "start_date": "2024-12-12",
-  "end_date": "2026-12-12",
-  "data_points": 22,
-  "win_rate": 22.73,
-  "profit_factor": 0.52,
-  "alpha_vs_spy": -19.36,
-  "total_return": -2.65,
-  "spy_return": 16.71,
-  "max_drawdown": -2.91,
-  "sharpe_ratio": -0.19,
-  "calmar_ratio": -0.46,
+  "generated_at": "2026-12-15",
+  "start_date": "2024-12-15",
+  "end_date": "2026-12-15",
+  "data_points": 24,
+  "win_rate": 20.83,
+  "profit_factor": 0.47,
+  "alpha_vs_spy": -18.04,
+  "total_return": -3.1,
+  "spy_return": 14.94,
+  "max_drawdown": -3.24,
+  "sharpe_ratio": -0.2,
+  "calmar_ratio": -0.48,
   "slippage_bps": 0.1,
-  "vix_at_run": 23.25,
-  "vix_regime": "23.25 — Normal",
+  "vix_at_run": 24.61,
+  "vix_regime": "24.61 — Normal",
   "rows": [
     {
       "ticker": "ARM",
@@ -214,6 +214,28 @@
       "exitReason": "TRAIL_STOP"
     },
     {
+      "ticker": "MELI",
+      "date": "2026-08-20",
+      "action": "BUY",
+      "pct_change": -0.1,
+      "win": false,
+      "entryPrice": 1899.66,
+      "exitPrice": 1897.76,
+      "exitDate": "2026-09-09",
+      "exitReason": "STOP_LOSS"
+    },
+    {
+      "ticker": "MELI",
+      "date": "2026-10-06",
+      "action": "BUY",
+      "pct_change": -6.47,
+      "win": false,
+      "entryPrice": 1862.47,
+      "exitPrice": 1741.95,
+      "exitDate": "2026-10-26",
+      "exitReason": "STOP_LOSS"
+    },
+    {
       "ticker": "ABNB",
       "date": "2026-07-01",
       "action": "BUY",
@@ -250,11 +272,11 @@
       "ticker": "PLTR",
       "date": "2026-12-01",
       "action": "BUY",
-      "pct_change": 5.11,
+      "pct_change": 2.81,
       "win": true,
       "entryPrice": 170.91,
-      "exitPrice": 179.65,
-      "exitDate": "2026-12-11",
+      "exitPrice": 175.71,
+      "exitDate": "2026-12-14",
       "exitReason": "TIME"
     }
   ]
