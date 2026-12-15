@@ -1,12 +1,12 @@
 # WallStreet Opportunities
 
-> **Scan Date:** 2026-12-15 | **Time:** 03:08:17 AM | **Session:** Pre-market | **Mode:** FAST | **Tickers Scanned:** 3
+> **Scan Date:** 2026-12-15 | **Time:** 07:07:48 AM | **Session:** Pre-market | **Mode:** FULL | **Tickers Scanned:** 5
 
 ## Market Context
 
 | Indicator | Value |
 | --------- | ----- |
-| VIX | 24.61 (ELEVATED) |
+| VIX | 24.02 (ELEVATED) |
 | Sector Health | Market Declining (SPY -1.11%) |
 | General Sentiment | Cautious — normal volatility |
 
@@ -18,7 +18,7 @@
 
 ## Scan Summary
 
-- **Total scanned:** 3
+- **Total scanned:** 5
 - **Passed filters:** 0
 - **Golden Trades (top 1%):** 0
 - **Explosive signals:** 0

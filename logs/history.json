@@ -13976,5 +13976,50 @@
     "price": 59.04999923706055,
     "score": 25,
     "action": "SELL"
+  },
+  {
+    "ticker": "SHOP",
+    "date": "2026-12-15",
+    "time": "07:07:48 AM",
+    "session": "Pre-market",
+    "price": 164.22999572753906,
+    "score": 75,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "AFRM",
+    "date": "2026-12-15",
+    "time": "07:07:48 AM",
+    "session": "Pre-market",
+    "price": 64.58999633789062,
+    "score": 50,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "IOT",
+    "date": "2026-12-15",
+    "time": "07:07:48 AM",
+    "session": "Pre-market",
+    "price": 40.66999816894531,
+    "score": 60,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "TOST",
+    "date": "2026-12-15",
+    "time": "07:07:48 AM",
+    "session": "Pre-market",
+    "price": 32.45000076293945,
+    "score": 50,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "APP",
+    "date": "2026-12-15",
+    "time": "07:07:48 AM",
+    "session": "Pre-market",
+    "price": 431.92999267578125,
+    "score": 65,
+    "action": "WATCH"
   }
 ]
