@@ -15103,3 +15103,26 @@
 [2026-12-17 17:01:42] [ERROR] 10/10 MSTR — FAILED (after retry)
 [2026-12-17 20:58:57] [ERROR] VIX analysis failed: No data found, symbol may be delisted
 [2026-12-17 20:58:57] [ERROR] 1/1 VIX — FAILED
+[2026-12-17 23:44:31] [ERROR] NVDA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-17 23:44:34] [ERROR] NVDA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-17 23:44:34] [ERROR] 1/10 NVDA — FAILED (after retry)
+[2026-12-17 23:44:37] [ERROR] TSLA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-17 23:44:41] [ERROR] TSLA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-17 23:44:41] [ERROR] 2/10 TSLA — FAILED (after retry)
+[2026-12-17 23:44:44] [ERROR] PLTR analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-17 23:44:47] [ERROR] PLTR analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-17 23:44:47] [ERROR] 3/10 PLTR — FAILED (after retry)
+[2026-12-17 23:44:51] [ERROR] AMD analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-17 23:44:54] [ERROR] AMD analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-17 23:44:54] [ERROR] 4/10 AMD — FAILED (after retry)
+[2026-12-17 23:44:57] [ERROR] MSFT analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-17 23:45:01] [ERROR] MSFT analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-17 23:45:01] [ERROR] 5/10 MSFT — FAILED (after retry)
+[2026-12-17 23:45:05] [ERROR] AAPL analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-17 23:45:08] [ERROR] AAPL analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-17 23:45:08] [ERROR] 6/10 AAPL — FAILED (after retry)
+[2026-12-17 23:45:11] [ERROR] AMZN analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-17 23:45:15] [ERROR] AMZN analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-17 23:45:15] [ERROR] 7/10 AMZN — FAILED (after retry)
+[2026-12-17 23:45:18] [ERROR] META analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-17 23:45:22] [ERROR] Telegram send failed: request to https://api.telegram.org/bot8439741390:[REDACTED]/sendMessage failed, reason: 
