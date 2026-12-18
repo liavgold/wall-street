@@ -15148,3 +15148,5 @@
 [2026-12-18 16:34:24] [ERROR] AMZN analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
 [2026-12-18 16:34:24] [ERROR] 7/10 AMZN — FAILED (after retry)
 [2026-12-18 16:34:28] [ERROR] META analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-18 20:58:01] [ERROR] VIX analysis failed: No data found, symbol may be delisted
+[2026-12-18 20:58:01] [ERROR] 1/1 VIX — FAILED
