@@ -38,5 +38,13 @@
     "stopPrice": 53.18,
     "breakevenNotified": true,
     "expiresAfter": "2027-02-15"
+  },
+  {
+    "ticker": "GDDY",
+    "entryDate": "2026-12-21",
+    "entryPrice": 101.95,
+    "stopPrice": 93.09,
+    "breakevenNotified": false,
+    "expiresAfter": "2027-03-21"
   }
 ]

@@ -15172,3 +15172,29 @@
 [2026-12-18 23:48:31] [ERROR] AMZN analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
 [2026-12-18 23:48:31] [ERROR] 7/10 AMZN — FAILED (after retry)
 [2026-12-18 23:48:35] [ERROR] META analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-21 20:00:38] [ERROR] TSLA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-21 20:00:42] [ERROR] TSLA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-21 20:00:42] [ERROR] 2/10 TSLA — FAILED (after retry)
+[2026-12-21 20:00:45] [ERROR] PLTR analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-21 20:00:49] [ERROR] PLTR analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-21 20:00:49] [ERROR] 3/10 PLTR — FAILED (after retry)
+[2026-12-21 20:00:53] [ERROR] AMD analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-21 20:00:57] [ERROR] AMD analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-21 20:00:57] [ERROR] 4/10 AMD — FAILED (after retry)
+[2026-12-21 20:01:00] [ERROR] MSFT analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-21 20:01:04] [ERROR] MSFT analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-21 20:01:04] [ERROR] 5/10 MSFT — FAILED (after retry)
+[2026-12-21 20:01:08] [ERROR] AAPL analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-21 20:01:13] [ERROR] AAPL analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-21 20:01:13] [ERROR] 6/10 AAPL — FAILED (after retry)
+[2026-12-21 20:01:17] [ERROR] AMZN analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-21 20:01:20] [ERROR] AMZN analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-21 20:01:20] [ERROR] 7/10 AMZN — FAILED (after retry)
+[2026-12-21 20:01:27] [ERROR] META analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-21 20:01:31] [ERROR] META analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-21 20:01:31] [ERROR] 8/10 META — FAILED (after retry)
+[2026-12-21 20:01:39] [ERROR] MSTR analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-21 20:01:42] [ERROR] MSTR analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2026-12-21 20:01:42] [ERROR] 10/10 MSTR — FAILED (after retry)
+[2026-12-21 20:14:46] [ERROR] Telegram send failed: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 260
+[2026-12-21 20:14:46] [ERROR] Telegram send failed: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 262

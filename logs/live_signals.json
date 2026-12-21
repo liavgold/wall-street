@@ -1,6 +1,29 @@
 {
-  "generated_at": "2026-12-18",
+  "generated_at": "2026-12-21",
   "threshold": 75,
-  "count": 0,
-  "signals": []
+  "count": 2,
+  "signals": [
+    {
+      "ticker": "AAPL",
+      "score": 80,
+      "close": 337.76,
+      "date": "2026-12-18",
+      "aboveSma200": true,
+      "atr14": 6.77,
+      "stopPrice": 324.22,
+      "stopPct": 4,
+      "sector": "BIG_TECH"
+    },
+    {
+      "ticker": "GDDY",
+      "score": 80,
+      "close": 101.95,
+      "date": "2026-12-18",
+      "aboveSma200": true,
+      "atr14": 4.43,
+      "stopPrice": 93.09,
+      "stopPct": 8.7,
+      "sector": "WEB_INFRA"
+    }
+  ]
 }
