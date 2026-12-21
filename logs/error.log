@@ -15290,3 +15290,7 @@
 [2026-12-21 22:44:25] [ERROR] 50/50 MSFT — FAILED
 [2026-12-21 22:44:28] [ERROR] Telegram send failed: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 260
 [2026-12-21 22:44:28] [ERROR] Telegram send failed: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 262
+[2026-12-21 23:28:51] [ERROR] VIX analysis failed: No data found, symbol may be delisted
+[2026-12-21 23:28:51] [ERROR] 1/1 VIX — FAILED
+[2026-12-21 23:28:54] [ERROR] Telegram send failed: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 260
+[2026-12-21 23:28:54] [ERROR] Telegram send failed: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 262
