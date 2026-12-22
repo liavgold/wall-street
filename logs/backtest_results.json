@@ -4,16 +4,16 @@
   "end_date": "2026-12-22",
   "data_points": 25,
   "win_rate": 20,
-  "profit_factor": 0.51,
-  "alpha_vs_spy": -25.76,
-  "total_return": -3.45,
-  "spy_return": 22.31,
+  "profit_factor": 0.52,
+  "alpha_vs_spy": -26.37,
+  "total_return": -3.37,
+  "spy_return": 23,
   "max_drawdown": -4.42,
   "sharpe_ratio": -0.19,
-  "calmar_ratio": -0.39,
+  "calmar_ratio": -0.38,
   "slippage_bps": 0.1,
-  "vix_at_run": 18.06,
-  "vix_regime": "18.06 — Normal",
+  "vix_at_run": 17.35,
+  "vix_regime": "17.35 — Normal",
   "rows": [
     {
       "ticker": "ARM",
@@ -283,11 +283,11 @@
       "ticker": "PLTR",
       "date": "2026-12-01",
       "action": "BUY",
-      "pct_change": 19.4,
+      "pct_change": 21.02,
       "win": true,
       "entryPrice": 170.91,
-      "exitPrice": 204.06,
-      "exitDate": "2026-12-18",
+      "exitPrice": 206.83,
+      "exitDate": "2026-12-21",
       "exitReason": "TIME"
     }
   ]

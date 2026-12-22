@@ -15321,3 +15321,5 @@
 [2026-12-22 17:48:41] [ERROR] 10/10 MSTR — FAILED (after retry)
 [2026-12-22 17:49:50] [ERROR] Telegram send failed: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 260
 [2026-12-22 17:49:50] [ERROR] Telegram send failed: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 262
+[2026-12-22 21:50:01] [ERROR] VIX analysis failed: No data found, symbol may be delisted
+[2026-12-22 21:50:01] [ERROR] 1/1 VIX — FAILED
