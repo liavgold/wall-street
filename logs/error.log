@@ -15433,3 +15433,5 @@
 [2026-12-24 17:30:49] [ERROR] MSTR analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
 [2026-12-24 17:30:53] [ERROR] MSTR analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
 [2026-12-24 17:30:53] [ERROR] 10/10 MSTR — FAILED (after retry)
+[2026-12-24 21:52:08] [ERROR] VIX analysis failed: No data found, symbol may be delisted
+[2026-12-24 21:52:08] [ERROR] 1/1 VIX — FAILED
