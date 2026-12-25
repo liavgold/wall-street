@@ -14246,5 +14246,59 @@
     "price": 65.9000015258789,
     "score": 40,
     "action": "WATCH"
+  },
+  {
+    "ticker": "SHOP",
+    "date": "2026-12-25",
+    "time": "03:45:12 PM",
+    "session": "Intraday",
+    "price": 179.99000549316406,
+    "score": 60,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "AFRM",
+    "date": "2026-12-25",
+    "time": "03:45:12 PM",
+    "session": "Intraday",
+    "price": 68.81999969482422,
+    "score": 50,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "HOOD",
+    "date": "2026-12-25",
+    "time": "03:45:12 PM",
+    "session": "Intraday",
+    "price": 76.63999938964844,
+    "score": 50,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "TOST",
+    "date": "2026-12-25",
+    "time": "03:45:12 PM",
+    "session": "Intraday",
+    "price": 34.369998931884766,
+    "score": 60,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "APP",
+    "date": "2026-12-25",
+    "time": "03:45:12 PM",
+    "session": "Intraday",
+    "price": 505.6499938964844,
+    "score": 60,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "CELH",
+    "date": "2026-12-25",
+    "time": "03:45:12 PM",
+    "session": "Intraday",
+    "price": 34.380001068115234,
+    "score": 60,
+    "action": "WATCH"
   }
 ]
