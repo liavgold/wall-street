@@ -14223,8 +14223,8 @@
   {
     "ticker": "META",
     "date": "2026-12-25",
-    "time": "07:29:15 PM",
-    "session": "Post-market",
+    "time": "12:27:19 PM",
+    "session": "Intraday",
     "price": 736.8900146484375,
     "score": 60,
     "action": "WATCH"
@@ -14232,8 +14232,8 @@
   {
     "ticker": "GOOGL",
     "date": "2026-12-25",
-    "time": "07:29:15 PM",
-    "session": "Post-market",
+    "time": "12:27:19 PM",
+    "session": "Intraday",
     "price": 292.9100036621094,
     "score": 50,
     "action": "WATCH"
@@ -14241,8 +14241,8 @@
   {
     "ticker": "MSTR",
     "date": "2026-12-25",
-    "time": "07:29:15 PM",
-    "session": "Post-market",
+    "time": "12:27:19 PM",
+    "session": "Intraday",
     "price": 65.9000015258789,
     "score": 40,
     "action": "WATCH"
