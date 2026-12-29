@@ -14336,5 +14336,41 @@
     "price": 290.1600036621094,
     "score": 50,
     "action": "WATCH"
+  },
+  {
+    "ticker": "SHOP",
+    "date": "2026-12-29",
+    "time": "07:16:01 PM",
+    "session": "Post-market",
+    "price": 175.07000732421875,
+    "score": 60,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "AFRM",
+    "date": "2026-12-29",
+    "time": "07:16:01 PM",
+    "session": "Post-market",
+    "price": 68.36000061035156,
+    "score": 50,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "IOT",
+    "date": "2026-12-29",
+    "time": "07:16:01 PM",
+    "session": "Post-market",
+    "price": 43.279998779296875,
+    "score": 60,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "TOST",
+    "date": "2026-12-29",
+    "time": "07:16:01 PM",
+    "session": "Post-market",
+    "price": 34.04999923706055,
+    "score": 60,
+    "action": "WATCH"
   }
 ]
