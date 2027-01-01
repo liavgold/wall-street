@@ -15924,3 +15924,5 @@
 [2027-01-01 21:49:07] [ERROR] 49/50 AAPL — FAILED
 [2027-01-01 21:49:10] [ERROR] MSFT analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
 [2027-01-01 21:49:10] [ERROR] 50/50 MSFT — FAILED
+[2027-01-01 22:36:39] [ERROR] VIX analysis failed: No data found, symbol may be delisted
+[2027-01-01 22:36:39] [ERROR] 1/1 VIX — FAILED
