@@ -49579,3 +49579,84 @@
 [2026-12-31 22:30:05] [INFO] Telegram alert sent successfully
 [2026-12-31 22:30:08] [INFO] Sending Telegram alert to chat 1226074960...
 [2026-12-31 22:30:08] [INFO] Telegram alert sent successfully
+[2027-01-01 18:40:08] [INFO] WallStreet Scanner — Mode: FAST | Session: Intraday (01:40:08 PM ET) | Tickers: 10
+[2027-01-01 18:40:08] [INFO] Fast mode: scanning top 10 priority tickers with auto-retry on failure
+[2027-01-01 18:40:08] [INFO] VIX: 17.69 [LOW] (rising) | SPY: 251 days | Yield Curve: +0.89% (normal)
+[2027-01-01 18:40:08] [INFO] Fetching 3 sector ETFs...
+[2027-01-01 18:40:09] [INFO] Sector ETFs: SMH: -1.4%  XLY: -0.72%  XLK: -1.37%
+[2027-01-01 18:40:09] [INFO] NVDA prices: Yahoo Finance — 251 days
+[2027-01-01 18:40:09] [ERROR] NVDA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:09] [WARN] NVDA — Retrying (fast mode auto-retry)...
+[2027-01-01 18:40:12] [INFO] NVDA prices: Yahoo Finance — 251 days
+[2027-01-01 18:40:13] [ERROR] NVDA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:13] [ERROR] 1/10 NVDA — FAILED (after retry)
+[2027-01-01 18:40:16] [INFO] TSLA prices: Yahoo Finance — 251 days
+[2027-01-01 18:40:16] [ERROR] TSLA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:16] [WARN] TSLA — Retrying (fast mode auto-retry)...
+[2027-01-01 18:40:19] [INFO] TSLA prices: Yahoo Finance — 251 days
+[2027-01-01 18:40:19] [ERROR] TSLA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:19] [ERROR] 2/10 TSLA — FAILED (after retry)
+[2027-01-01 18:40:22] [INFO] PLTR prices: Yahoo Finance — 251 days
+[2027-01-01 18:40:23] [ERROR] PLTR analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:23] [WARN] PLTR — Retrying (fast mode auto-retry)...
+[2027-01-01 18:40:26] [INFO] PLTR prices: Yahoo Finance — 251 days
+[2027-01-01 18:40:26] [ERROR] PLTR analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:26] [ERROR] 3/10 PLTR — FAILED (after retry)
+[2027-01-01 18:40:29] [INFO] AMD prices: Yahoo Finance — 251 days
+[2027-01-01 18:40:29] [ERROR] AMD analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:29] [WARN] AMD — Retrying (fast mode auto-retry)...
+[2027-01-01 18:40:33] [INFO] AMD prices: Yahoo Finance — 251 days
+[2027-01-01 18:40:33] [ERROR] AMD analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:33] [ERROR] 4/10 AMD — FAILED (after retry)
+[2027-01-01 18:40:36] [INFO] MSFT prices: Yahoo Finance — 251 days
+[2027-01-01 18:40:36] [ERROR] MSFT analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:36] [WARN] MSFT — Retrying (fast mode auto-retry)...
+[2027-01-01 18:40:39] [INFO] MSFT prices: Yahoo Finance — 251 days
+[2027-01-01 18:40:40] [ERROR] MSFT analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:40] [ERROR] 5/10 MSFT — FAILED (after retry)
+[2027-01-01 18:40:43] [INFO] AAPL prices: Yahoo Finance — 251 days
+[2027-01-01 18:40:43] [ERROR] AAPL analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:43] [WARN] AAPL — Retrying (fast mode auto-retry)...
+[2027-01-01 18:40:46] [INFO] AAPL prices: Yahoo Finance — 251 days
+[2027-01-01 18:40:47] [ERROR] AAPL analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:47] [ERROR] 6/10 AAPL — FAILED (after retry)
+[2027-01-01 18:40:50] [INFO] AMZN prices: Yahoo Finance — 251 days
+[2027-01-01 18:40:50] [ERROR] AMZN analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:50] [WARN] AMZN — Retrying (fast mode auto-retry)...
+[2027-01-01 18:40:53] [INFO] AMZN prices: Yahoo Finance — 251 days
+[2027-01-01 18:40:53] [ERROR] AMZN analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:53] [ERROR] 7/10 AMZN — FAILED (after retry)
+[2027-01-01 18:40:57] [INFO] META prices: Yahoo Finance — 251 days
+[2027-01-01 18:40:57] [ERROR] META analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:57] [WARN] META — Retrying (fast mode auto-retry)...
+[2027-01-01 18:41:00] [INFO] META prices: Yahoo Finance — 251 days
+[2027-01-01 18:41:01] [WARN] Recommendation trends unavailable for META: Request failed with status code 429
+[2027-01-01 18:41:01] [WARN] Earnings calendar unavailable for META: Request failed with status code 429
+[2027-01-01 18:41:01] [WARN] Earnings surprise unavailable: Request failed with status code 429
+[2027-01-01 18:41:01] [WARN] Company news unavailable for META: Request failed with status code 429
+[2027-01-01 18:41:01] [INFO] 8/10 META — BUY (90)
+[2027-01-01 18:41:04] [INFO] GOOGL prices: Yahoo Finance — 251 days
+[2027-01-01 18:41:04] [WARN] Recommendation trends unavailable for GOOGL: Request failed with status code 429
+[2027-01-01 18:41:04] [WARN] Company news unavailable for GOOGL: Request failed with status code 429
+[2027-01-01 18:41:04] [WARN] Earnings calendar unavailable for GOOGL: Request failed with status code 429
+[2027-01-01 18:41:04] [WARN] Earnings surprise unavailable: Request failed with status code 429
+[2027-01-01 18:41:04] [INFO] 9/10 GOOGL — WATCH (50)
+[2027-01-01 18:41:07] [INFO] MSTR prices: Yahoo Finance — 251 days
+[2027-01-01 18:41:07] [WARN] Recommendation trends unavailable for MSTR: Request failed with status code 429
+[2027-01-01 18:41:07] [WARN] Company news unavailable for MSTR: Request failed with status code 429
+[2027-01-01 18:41:07] [WARN] Earnings surprise unavailable: Request failed with status code 429
+[2027-01-01 18:41:07] [WARN] Earnings calendar unavailable for MSTR: Request failed with status code 429
+[2027-01-01 18:41:08] [INFO] 10/10 MSTR — WATCH (40)
+[2027-01-01 18:41:08] [INFO] ═════════════════════════════════════════════════════════════════
+[2027-01-01 18:41:08] [INFO]   SCAN COMPLETE — FAST | Intraday (01:40:08 PM ET)
+[2027-01-01 18:41:08] [INFO] ─────────────────────────────────────────────────────────────────
+[2027-01-01 18:41:08] [INFO]   Tickers scanned:    10
+[2027-01-01 18:41:08] [INFO]   Successful:         3
+[2027-01-01 18:41:08] [INFO]   Failed:             7
+[2027-01-01 18:41:08] [INFO]   Passed all filters: 0
+[2027-01-01 18:41:08] [INFO] ═════════════════════════════════════════════════════════════════
+[2027-01-01 18:41:08] [INFO] Results saved to OPPORTUNITIES.md
+[2027-01-01 18:41:08] [INFO] Sending Telegram alert to chat 1226074960...
+[2027-01-01 18:41:08] [INFO] Telegram alert sent successfully
+[2027-01-01 18:54:07] [INFO] Sending Telegram alert to chat 1226074960...
+[2027-01-01 18:54:08] [INFO] Telegram alert sent successfully

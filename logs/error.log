@@ -15816,3 +15816,25 @@
 [2026-12-31 18:20:52] [ERROR] META analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
 [2026-12-31 22:30:05] [ERROR] VIX analysis failed: No data found, symbol may be delisted
 [2026-12-31 22:30:05] [ERROR] 1/1 VIX — FAILED
+[2027-01-01 18:40:09] [ERROR] NVDA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:13] [ERROR] NVDA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:13] [ERROR] 1/10 NVDA — FAILED (after retry)
+[2027-01-01 18:40:16] [ERROR] TSLA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:19] [ERROR] TSLA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:19] [ERROR] 2/10 TSLA — FAILED (after retry)
+[2027-01-01 18:40:23] [ERROR] PLTR analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:26] [ERROR] PLTR analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:26] [ERROR] 3/10 PLTR — FAILED (after retry)
+[2027-01-01 18:40:29] [ERROR] AMD analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:33] [ERROR] AMD analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:33] [ERROR] 4/10 AMD — FAILED (after retry)
+[2027-01-01 18:40:36] [ERROR] MSFT analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:40] [ERROR] MSFT analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:40] [ERROR] 5/10 MSFT — FAILED (after retry)
+[2027-01-01 18:40:43] [ERROR] AAPL analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:47] [ERROR] AAPL analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:47] [ERROR] 6/10 AAPL — FAILED (after retry)
+[2027-01-01 18:40:50] [ERROR] AMZN analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:53] [ERROR] AMZN analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 18:40:53] [ERROR] 7/10 AMZN — FAILED (after retry)
+[2027-01-01 18:40:57] [ERROR] META analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
