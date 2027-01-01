@@ -49660,3 +49660,185 @@
 [2027-01-01 18:41:08] [INFO] Telegram alert sent successfully
 [2027-01-01 18:54:07] [INFO] Sending Telegram alert to chat 1226074960...
 [2027-01-01 18:54:08] [INFO] Telegram alert sent successfully
+[2027-01-01 21:46:27] [INFO] WallStreet Scanner — Mode: FULL | Session: Post-market (04:46:27 PM ET) | Tickers: 50
+[2027-01-01 21:46:28] [INFO] VIX: 17.69 [LOW] (rising) | SPY: 251 days | Yield Curve: +0.89% (normal)
+[2027-01-01 21:46:28] [INFO] Fetching 7 sector ETFs...
+[2027-01-01 21:46:28] [INFO] Sector ETFs: SMH: -1.4%  XLY: -0.72%  XLK: -1.37%  HACK: -1.22%  SKYY: -1.12%  BITO: +2.04%  ARKF: -0.32%
+[2027-01-01 21:46:28] [INFO] NVDA prices: Yahoo Finance — 251 days
+[2027-01-01 21:46:28] [ERROR] NVDA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:46:28] [ERROR] 1/50 NVDA — FAILED
+[2027-01-01 21:46:31] [INFO] TSLA prices: Yahoo Finance — 251 days
+[2027-01-01 21:46:31] [ERROR] TSLA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:46:31] [ERROR] 2/50 TSLA — FAILED
+[2027-01-01 21:46:35] [INFO] AMD prices: Yahoo Finance — 251 days
+[2027-01-01 21:46:35] [ERROR] AMD analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:46:35] [ERROR] 3/50 AMD — FAILED
+[2027-01-01 21:46:38] [INFO] PLTR prices: Yahoo Finance — 251 days
+[2027-01-01 21:46:38] [ERROR] PLTR analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:46:38] [ERROR] 4/50 PLTR — FAILED
+[2027-01-01 21:46:41] [INFO] MSTR prices: Yahoo Finance — 251 days
+[2027-01-01 21:46:41] [ERROR] MSTR analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:46:41] [ERROR] 5/50 MSTR — FAILED
+[2027-01-01 21:46:44] [INFO] SMCI prices: Yahoo Finance — 251 days
+[2027-01-01 21:46:45] [ERROR] SMCI analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:46:45] [ERROR] 6/50 SMCI — FAILED
+[2027-01-01 21:46:48] [INFO] PANW prices: Yahoo Finance — 251 days
+[2027-01-01 21:46:48] [ERROR] PANW analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:46:48] [ERROR] 7/50 PANW — FAILED
+[2027-01-01 21:46:51] [INFO] ELF prices: Yahoo Finance — 251 days
+[2027-01-01 21:46:51] [ERROR] ELF analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:46:51] [ERROR] 8/50 ELF — FAILED
+[2027-01-01 21:46:54] [INFO] CRWD prices: Yahoo Finance — 251 days
+[2027-01-01 21:46:55] [ERROR] CRWD analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:46:55] [ERROR] 9/50 CRWD — FAILED
+[2027-01-01 21:46:58] [INFO] SNOW prices: Yahoo Finance — 251 days
+[2027-01-01 21:46:58] [ERROR] SNOW analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:46:58] [ERROR] 10/50 SNOW — FAILED
+[2027-01-01 21:47:01] [INFO] NET prices: Yahoo Finance — 251 days
+[2027-01-01 21:47:01] [ERROR] NET analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:47:01] [ERROR] 11/50 NET — FAILED
+[2027-01-01 21:47:05] [INFO] DDOG prices: Yahoo Finance — 251 days
+[2027-01-01 21:47:05] [ERROR] DDOG analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:47:05] [ERROR] 12/50 DDOG — FAILED
+[2027-01-01 21:47:08] [INFO] COIN prices: Yahoo Finance — 251 days
+[2027-01-01 21:47:08] [ERROR] COIN analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:47:08] [ERROR] 13/50 COIN — FAILED
+[2027-01-01 21:47:11] [INFO] MELI prices: Yahoo Finance — 251 days
+[2027-01-01 21:47:12] [ERROR] MELI analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:47:12] [ERROR] 14/50 MELI — FAILED
+[2027-01-01 21:47:15] [INFO] TTD prices: Yahoo Finance — 251 days
+[2027-01-01 21:47:15] [ERROR] TTD analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:47:15] [ERROR] 15/50 TTD — FAILED
+[2027-01-01 21:47:18] [INFO] SHOP prices: Yahoo Finance — 251 days
+[2027-01-01 21:47:18] [WARN] Earnings surprise unavailable: Request failed with status code 429
+[2027-01-01 21:47:18] [WARN] Recommendation trends unavailable for SHOP: Request failed with status code 429
+[2027-01-01 21:47:18] [WARN] Earnings calendar unavailable for SHOP: Request failed with status code 429
+[2027-01-01 21:47:18] [WARN] Company news unavailable for SHOP: Request failed with status code 429
+[2027-01-01 21:47:18] [INFO] 16/50 SHOP — WATCH (60)
+[2027-01-01 21:47:21] [ERROR] SQ analysis failed: No data found, symbol may be delisted
+[2027-01-01 21:47:21] [ERROR] 17/50 SQ — FAILED
+[2027-01-01 21:47:24] [INFO] AFRM prices: Yahoo Finance — 251 days
+[2027-01-01 21:47:24] [WARN] Company news unavailable for AFRM: Request failed with status code 429
+[2027-01-01 21:47:24] [WARN] Recommendation trends unavailable for AFRM: Request failed with status code 429
+[2027-01-01 21:47:24] [WARN] Earnings surprise unavailable: Request failed with status code 429
+[2027-01-01 21:47:24] [WARN] Earnings calendar unavailable for AFRM: Request failed with status code 429
+[2027-01-01 21:47:24] [INFO] 18/50 AFRM — WATCH (50)
+[2027-01-01 21:47:27] [INFO] HOOD prices: Yahoo Finance — 251 days
+[2027-01-01 21:47:28] [WARN] Company news unavailable for HOOD: Request failed with status code 429
+[2027-01-01 21:47:28] [WARN] Earnings calendar unavailable for HOOD: Request failed with status code 429
+[2027-01-01 21:47:28] [WARN] Recommendation trends unavailable for HOOD: Request failed with status code 429
+[2027-01-01 21:47:28] [WARN] Earnings surprise unavailable: Request failed with status code 429
+[2027-01-01 21:47:28] [INFO] 19/50 HOOD — WATCH (50)
+[2027-01-01 21:47:31] [INFO] RBLX prices: Yahoo Finance — 251 days
+[2027-01-01 21:47:31] [ERROR] RBLX analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:47:31] [ERROR] 20/50 RBLX — FAILED
+[2027-01-01 21:47:34] [INFO] UBER prices: Yahoo Finance — 251 days
+[2027-01-01 21:47:35] [ERROR] UBER analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:47:35] [ERROR] 21/50 UBER — FAILED
+[2027-01-01 21:47:38] [INFO] ABNB prices: Yahoo Finance — 251 days
+[2027-01-01 21:47:38] [ERROR] ABNB analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:47:38] [ERROR] 22/50 ABNB — FAILED
+[2027-01-01 21:47:41] [INFO] DASH prices: Yahoo Finance — 251 days
+[2027-01-01 21:47:41] [ERROR] DASH analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:47:41] [ERROR] 23/50 DASH — FAILED
+[2027-01-01 21:47:44] [INFO] DUOL prices: Yahoo Finance — 251 days
+[2027-01-01 21:47:45] [ERROR] DUOL analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:47:45] [ERROR] 24/50 DUOL — FAILED
+[2027-01-01 21:47:48] [INFO] MNDY prices: Yahoo Finance — 251 days
+[2027-01-01 21:47:48] [ERROR] MNDY analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:47:48] [ERROR] 25/50 MNDY — FAILED
+[2027-01-01 21:47:51] [INFO] ZS prices: Yahoo Finance — 251 days
+[2027-01-01 21:47:51] [ERROR] ZS analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:47:51] [ERROR] 26/50 ZS — FAILED
+[2027-01-01 21:47:54] [INFO] OKTA prices: Yahoo Finance — 251 days
+[2027-01-01 21:47:54] [ERROR] OKTA analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:47:54] [ERROR] 27/50 OKTA — FAILED
+[2027-01-01 21:47:57] [INFO] BILL prices: Yahoo Finance — 251 days
+[2027-01-01 21:47:58] [ERROR] BILL analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:47:58] [ERROR] 28/50 BILL — FAILED
+[2027-01-01 21:48:01] [INFO] HUBS prices: Yahoo Finance — 251 days
+[2027-01-01 21:48:01] [ERROR] HUBS analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:48:01] [ERROR] 29/50 HUBS — FAILED
+[2027-01-01 21:48:04] [INFO] GDDY prices: Yahoo Finance — 251 days
+[2027-01-01 21:48:04] [ERROR] GDDY analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:48:04] [ERROR] 30/50 GDDY — FAILED
+[2027-01-01 21:48:07] [INFO] TEAM prices: Yahoo Finance — 251 days
+[2027-01-01 21:48:08] [ERROR] TEAM analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:48:08] [ERROR] 31/50 TEAM — FAILED
+[2027-01-01 21:48:11] [INFO] MDB prices: Yahoo Finance — 251 days
+[2027-01-01 21:48:11] [ERROR] MDB analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:48:11] [ERROR] 32/50 MDB — FAILED
+[2027-01-01 21:48:14] [INFO] ESTC prices: Yahoo Finance — 251 days
+[2027-01-01 21:48:14] [ERROR] ESTC analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:48:14] [ERROR] 33/50 ESTC — FAILED
+[2027-01-01 21:48:17] [INFO] IOT prices: Yahoo Finance — 251 days
+[2027-01-01 21:48:18] [ERROR] IOT analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:48:18] [ERROR] 34/50 IOT — FAILED
+[2027-01-01 21:48:21] [ERROR] CFLT analysis failed: No data found, symbol may be delisted
+[2027-01-01 21:48:21] [ERROR] 35/50 CFLT — FAILED
+[2027-01-01 21:48:24] [INFO] TOST prices: Yahoo Finance — 251 days
+[2027-01-01 21:48:24] [WARN] Earnings surprise unavailable: Request failed with status code 429
+[2027-01-01 21:48:24] [WARN] Earnings calendar unavailable for TOST: Request failed with status code 429
+[2027-01-01 21:48:24] [WARN] Company news unavailable for TOST: Request failed with status code 429
+[2027-01-01 21:48:24] [WARN] Recommendation trends unavailable for TOST: Request failed with status code 429
+[2027-01-01 21:48:24] [INFO] 36/50 TOST — WATCH (60)
+[2027-01-01 21:48:27] [INFO] APP prices: Yahoo Finance — 251 days
+[2027-01-01 21:48:27] [WARN] Earnings surprise unavailable: Request failed with status code 429
+[2027-01-01 21:48:27] [WARN] Earnings calendar unavailable for APP: Request failed with status code 429
+[2027-01-01 21:48:27] [WARN] Company news unavailable for APP: Request failed with status code 429
+[2027-01-01 21:48:27] [WARN] Recommendation trends unavailable for APP: Request failed with status code 429
+[2027-01-01 21:48:27] [INFO] 37/50 APP — WATCH (60)
+[2027-01-01 21:48:30] [INFO] CELH prices: Yahoo Finance — 251 days
+[2027-01-01 21:48:30] [WARN] Earnings calendar unavailable for CELH: Request failed with status code 429
+[2027-01-01 21:48:30] [WARN] Company news unavailable for CELH: Request failed with status code 429
+[2027-01-01 21:48:30] [WARN] Earnings surprise unavailable: Request failed with status code 429
+[2027-01-01 21:48:30] [WARN] Recommendation trends unavailable for CELH: Request failed with status code 429
+[2027-01-01 21:48:30] [INFO] 38/50 CELH — WATCH (60)
+[2027-01-01 21:48:33] [INFO] ONON prices: Yahoo Finance — 251 days
+[2027-01-01 21:48:34] [ERROR] ONON analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:48:34] [ERROR] 39/50 ONON — FAILED
+[2027-01-01 21:48:37] [INFO] DECK prices: Yahoo Finance — 251 days
+[2027-01-01 21:48:37] [ERROR] DECK analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:48:37] [ERROR] 40/50 DECK — FAILED
+[2027-01-01 21:48:40] [INFO] AXON prices: Yahoo Finance — 251 days
+[2027-01-01 21:48:40] [ERROR] AXON analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:48:40] [ERROR] 41/50 AXON — FAILED
+[2027-01-01 21:48:43] [INFO] TW prices: Yahoo Finance — 251 days
+[2027-01-01 21:48:43] [INFO] 42/50 TW — WATCH (45)
+[2027-01-01 21:48:47] [INFO] FICO prices: Yahoo Finance — 251 days
+[2027-01-01 21:48:47] [ERROR] FICO analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:48:47] [ERROR] 43/50 FICO — FAILED
+[2027-01-01 21:48:50] [INFO] LULU prices: Yahoo Finance — 251 days
+[2027-01-01 21:48:50] [ERROR] LULU analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:48:50] [ERROR] 44/50 LULU — FAILED
+[2027-01-01 21:48:53] [INFO] WDAY prices: Yahoo Finance — 251 days
+[2027-01-01 21:48:53] [ERROR] WDAY analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:48:53] [ERROR] 45/50 WDAY — FAILED
+[2027-01-01 21:48:56] [INFO] ADSK prices: Yahoo Finance — 251 days
+[2027-01-01 21:48:57] [ERROR] ADSK analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:48:57] [ERROR] 46/50 ADSK — FAILED
+[2027-01-01 21:49:00] [INFO] FTNT prices: Yahoo Finance — 251 days
+[2027-01-01 21:49:00] [ERROR] FTNT analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:49:00] [ERROR] 47/50 FTNT — FAILED
+[2027-01-01 21:49:03] [INFO] ARM prices: Yahoo Finance — 251 days
+[2027-01-01 21:49:03] [ERROR] ARM analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:49:03] [ERROR] 48/50 ARM — FAILED
+[2027-01-01 21:49:06] [INFO] AAPL prices: Yahoo Finance — 251 days
+[2027-01-01 21:49:07] [ERROR] AAPL analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:49:07] [ERROR] 49/50 AAPL — FAILED
+[2027-01-01 21:49:10] [INFO] MSFT prices: Yahoo Finance — 251 days
+[2027-01-01 21:49:10] [ERROR] MSFT analysis failed: CRITICAL: No Claude Credits. Analysis halted to prevent inaccurate scoring.
+[2027-01-01 21:49:10] [ERROR] 50/50 MSFT — FAILED
+[2027-01-01 21:49:10] [INFO] ═════════════════════════════════════════════════════════════════
+[2027-01-01 21:49:10] [INFO]   SCAN COMPLETE — FULL | Post-market (04:46:27 PM ET)
+[2027-01-01 21:49:10] [INFO] ─────────────────────────────────────────────────────────────────
+[2027-01-01 21:49:10] [INFO]   Tickers scanned:    50
+[2027-01-01 21:49:10] [INFO]   Successful:         7
+[2027-01-01 21:49:10] [INFO]   Failed:             43
+[2027-01-01 21:49:10] [INFO]   Passed all filters: 0
+[2027-01-01 21:49:10] [INFO] ═════════════════════════════════════════════════════════════════
+[2027-01-01 21:49:10] [INFO] Results saved to OPPORTUNITIES.md
+[2027-01-01 21:49:10] [INFO] Sending Telegram alert to chat 1226074960...
+[2027-01-01 21:49:11] [INFO] Telegram alert sent successfully
+[2027-01-01 21:49:13] [INFO] Sending Telegram alert to chat 1226074960...
+[2027-01-01 21:49:14] [INFO] Telegram alert sent successfully

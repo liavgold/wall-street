@@ -1,6 +1,6 @@
 # WallStreet Opportunities
 
-> **Scan Date:** 2027-01-01 | **Time:** 01:40:08 PM | **Session:** Intraday | **Mode:** FAST | **Tickers Scanned:** 3
+> **Scan Date:** 2027-01-01 | **Time:** 04:46:27 PM | **Session:** Post-market | **Mode:** FULL | **Tickers Scanned:** 7
 
 ## Market Context
 
@@ -18,7 +18,7 @@
 
 ## Scan Summary
 
-- **Total scanned:** 3
+- **Total scanned:** 7
 - **Passed filters:** 0
 - **Golden Trades (top 1%):** 0
 - **Explosive signals:** 0

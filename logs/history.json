@@ -14471,5 +14471,68 @@
     "price": 64.0999984741211,
     "score": 40,
     "action": "WATCH"
+  },
+  {
+    "ticker": "SHOP",
+    "date": "2027-01-01",
+    "time": "04:46:27 PM",
+    "session": "Post-market",
+    "price": 172.11000061035156,
+    "score": 60,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "AFRM",
+    "date": "2027-01-01",
+    "time": "04:46:27 PM",
+    "session": "Post-market",
+    "price": 65.31999969482422,
+    "score": 50,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "HOOD",
+    "date": "2027-01-01",
+    "time": "04:46:27 PM",
+    "session": "Post-market",
+    "price": 69.95999908447266,
+    "score": 50,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "TOST",
+    "date": "2027-01-01",
+    "time": "04:46:27 PM",
+    "session": "Post-market",
+    "price": 33.43000030517578,
+    "score": 60,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "APP",
+    "date": "2027-01-01",
+    "time": "04:46:27 PM",
+    "session": "Post-market",
+    "price": 493.239990234375,
+    "score": 60,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "CELH",
+    "date": "2027-01-01",
+    "time": "04:46:27 PM",
+    "session": "Post-market",
+    "price": 31.920000076293945,
+    "score": 60,
+    "action": "WATCH"
+  },
+  {
+    "ticker": "TW",
+    "date": "2027-01-01",
+    "time": "04:46:27 PM",
+    "session": "Post-market",
+    "price": 125.23999786376953,
+    "score": 45,
+    "action": "WATCH"
   }
 ]
